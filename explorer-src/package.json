@@ -1,0 +1,20 @@
+{
+  "name": "jarvis-v5-islands",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build-only tooling for prebuilt /v5 React islands. Not part of the main pnpm workspace or the deployer build: the bundle it writes to public/v5 is committed and pinned.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "devDependencies": {
+    "@svar-ui/react-core": "2.6.0",
+    "@svar-ui/react-filemanager": "2.6.0",
+    "esbuild": "0.25.12",
+    "pdfjs-dist": "5.4.149",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  }
+}

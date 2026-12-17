@@ -1,0 +1,16 @@
+{
+  "dataDir": "./data",
+  "listen": { "host": "127.0.0.1", "port": 8797 },
+  "sync": { "intervalMinutes": 360, "contentPerRun": 60, "recheckPerRun": 40, "delayMs": 250 },
+  "sources": [
+    {
+      "id": "wfg-how-to",
+      "title": "WFG — Comment Faire (How to)",
+      "kind": "dropbox-shared-link",
+      "url": "https://www.dropbox.com/scl/fo/cf9zuxd5djlzk9175rd66/AGPTKBLRSzTBDLPAvXCrc8w?rlkey=hflzfrigg94ev9njfj6i85e1a&dl=0",
+      "access": "all-users",
+      "credentialEnv": "JARVIS_DOCUMENTS_DROPBOX_TOKEN",
+      "snapshot": ["seed/wfg-snapshot.json"]
+    }
+  ]
+}

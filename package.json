@@ -1,0 +1,22 @@
+{
+  "name": "jarvis-documents",
+  "version": "1.0.0",
+  "description": "Gestionnaire de documents JARVIS : index Dropbox (lien partagé), recherche dans les noms et le contenu, aperçus, synchronisation incrémentale.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "jarvis-documents": "src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node src/cli.mjs check",
+    "sync": "node src/cli.mjs sync",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.4.149"
+  }
+}

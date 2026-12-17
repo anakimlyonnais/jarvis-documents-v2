@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>JARVIS Documents</title>
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/explorer.css">
+  <script src="/explorer.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top"><h1>Documents</h1><button type="button" id="logout" hidden>Changer de clé</button></header>
+  <main>
+    <form id="login" class="card" hidden>
+      <h2>Accès</h2>
+      <p>Entrez la clé d’accès fournie par l’administrateur de ce service.</p>
+      <label for="key">Clé d’accès</label>
+      <input id="key" type="password" autocomplete="off" spellcheck="false" required>
+      <button type="submit">Ouvrir</button>
+      <p id="loginError" class="error" role="alert"></p>
+    </form>
+    <section id="docs" aria-label="Explorateur de documents"></section>
+  </main>
+</body>
+</html>

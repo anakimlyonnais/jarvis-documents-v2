@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "JARVIS Documents V2",
+  "description": "Gestionnaire de documents pour un dossier Dropbox partagé : exploration récursive, synchronisation incrémentale, recherche dans les noms et le contenu, aperçus PDF/images/texte/Office, bureau et mobile.",
+  "category": "documents",
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "features": [
+    "Exploration récursive sans limite de profondeur",
+    "Synchronisation incrémentale (nouveaux, modifiés, supprimés)",
+    "Recherche sans accents dans les noms et le contenu",
+    "Aperçus PDF, images, texte, Markdown et Office",
+    "Télécharger, ouvrir dans Dropbox, copier le lien",
+    "Fournisseur pour JARVIS Search"
+  ],
+  "dependencies": [
+    "Node.js >= 22.13",
+    "pdfjs-dist 5.4.149"
+  ],
+  "permissions": [
+    "Réseau sortant vers Dropbox (API officielle et liens partagés)",
+    "Écriture de l'index dans data/"
+  ],
+  "license": "MIT",
+  "icon": "folder-search",
+  "screenshots": [],
+  "version": "v1.0.0",
+  "owner": "Anakim"
+}
